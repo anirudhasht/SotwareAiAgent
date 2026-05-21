@@ -21,7 +21,7 @@ public class AgentController {
 
     @PostMapping("/prompt")
     public String runAgent(@RequestBody RequestDTO dto){
-//        String prompt=promptservice.buildPrompt(dto.getPrompt());
+
         return service.runAgent(dto.getPrompt());
 
     }

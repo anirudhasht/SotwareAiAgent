@@ -1,6 +1,6 @@
 package com.AISoftwareAgent.AiSoftwareAgent.service;
 
-import com.AISoftwareAgent.AiSoftwareAgent.tools.CodeAnalysisTool;
+import com.AISoftwareAgent.AiSoftwareAgent.tools.CodeGenarationTool;
 import dev.langchain4j.data.message.AiMessage;
 import dev.langchain4j.data.message.UserMessage;
 import dev.langchain4j.memory.ChatMemory;
@@ -11,8 +11,8 @@ import org.springframework.stereotype.Service;
 public class AgentService {
     private final ChatLanguageModel model;
     private final ChatMemory memory;
-    private final CodeAnalysisTool tool1;
-    AgentService(ChatLanguageModel model, ChatMemory memory,CodeAnalysisTool tool1){
+    private final CodeGenarationTool tool1;
+    AgentService(ChatLanguageModel model, ChatMemory memory, CodeGenarationTool tool1){
         this.model=model;
         this.memory=memory;
         this.tool1=tool1;

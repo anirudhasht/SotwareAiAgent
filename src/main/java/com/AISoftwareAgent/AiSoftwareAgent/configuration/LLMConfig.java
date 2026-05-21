@@ -1,7 +1,7 @@
 package com.AISoftwareAgent.AiSoftwareAgent.configuration;
 
 import com.AISoftwareAgent.AiSoftwareAgent.agent.SoftwareEngineerAgent;
-import com.AISoftwareAgent.AiSoftwareAgent.tools.CodeAnalysisTool;
+import com.AISoftwareAgent.AiSoftwareAgent.tools.CodeGenarationTool;
 import dev.langchain4j.model.chat.ChatLanguageModel;
 import dev.langchain4j.model.ollama.OllamaChatModel;
 import dev.langchain4j.service.AiServices;
@@ -23,7 +23,7 @@ public class LLMConfig {
     }
     @Bean
     public SoftwareEngineerAgent softwareEngineerAgent(ChatLanguageModel model,
-                                                       CodeAnalysisTool tool) {
+                                                       CodeGenarationTool tool) {
 
         return AiServices.builder(SoftwareEngineerAgent.class)
                 .chatLanguageModel(model)
